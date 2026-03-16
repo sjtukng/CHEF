@@ -38,11 +38,6 @@ python main.py
 - `test.py` - Testing script
 - `visualization/` - Visualization scripts
 
-## Key Features
-
-- Uses CLIP for text and image embeddings
-- Mixture of Experts (MoE) for specialized classification
-- Distributed Data Parallel (DDP) training
 - Food-101 dataset (101 food categories)
 
 ## Note
