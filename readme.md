@@ -40,8 +40,3 @@ python main.py
 
 - Food-101 dataset (101 food categories)
 
-## Note
-
-The code has a typo: `worLd_size` should be `world_size`. You may need to fix this in `main.py` if you encounter issues.
-
-For detailed explanations, see the Chinese documentation in `readme.txt`.
