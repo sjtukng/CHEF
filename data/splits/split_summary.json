@@ -1,0 +1,45 @@
+{
+  "isia_food500": {
+    "categories": 500,
+    "images": 399726,
+    "provenance": "official distributed split lists",
+    "split_counts": {
+      "test": 120143,
+      "train": 239379,
+      "val": 40204
+    }
+  },
+  "uec_food256": {
+    "categories": 256,
+    "folds": [
+      {
+        "fold": 1,
+        "test": 6279,
+        "train": 25116
+      },
+      {
+        "fold": 2,
+        "test": 6280,
+        "train": 25115
+      },
+      {
+        "fold": 3,
+        "test": 6278,
+        "train": 25117
+      },
+      {
+        "fold": 4,
+        "test": 6279,
+        "train": 25116
+      },
+      {
+        "fold": 5,
+        "test": 6279,
+        "train": 25116
+      }
+    ],
+    "image_associations": 31395,
+    "provenance": "project-generated grouped five-fold protocol",
+    "unique_physical_image_stems": 28897
+  }
+}

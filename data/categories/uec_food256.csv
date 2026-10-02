@@ -1,0 +1,257 @@
+﻿class_id,class_name,description_file
+1,rice,rice.txt
+2,eels on rice,eels on rice.txt
+3,pilaf,pilaf.txt
+4,chicken-'n'-egg on rice,chicken-'n'-egg on rice.txt
+5,pork cutlet on rice,pork cutlet on rice.txt
+6,beef curry,beef curry.txt
+7,sushi,sushi.txt
+8,chicken rice,chicken rice.txt
+9,fried rice,fried rice.txt
+10,tempura bowl,tempura bowl.txt
+11,bibimbap,bibimbap.txt
+12,toast,toast.txt
+13,croissant,croissant.txt
+14,roll bread,roll bread.txt
+15,raisin bread,raisin bread.txt
+16,chip butty,chip butty.txt
+17,hamburger,hamburger.txt
+18,pizza,pizza.txt
+19,sandwiches,sandwiches.txt
+20,udon noodle,udon noodle.txt
+21,tempura udon,tempura udon.txt
+22,soba noodle,soba noodle.txt
+23,ramen noodle,ramen noodle.txt
+24,beef noodle,beef noodle.txt
+25,tensin noodle,tensin noodle.txt
+26,fried noodle,fried noodle.txt
+27,spaghetti,spaghetti.txt
+28,Japanese-style pancake,Japanese-style pancake.txt
+29,takoyaki,takoyaki.txt
+30,gratin,gratin.txt
+31,sauteed vegetables,sauteed vegetables.txt
+32,croquette,croquette.txt
+33,grilled eggplant,grilled eggplant.txt
+34,sauteed spinach,sauteed spinach.txt
+35,vegetable tempura,vegetable tempura.txt
+36,miso soup,miso soup.txt
+37,potage,potage.txt
+38,sausage,sausage.txt
+39,oden,oden.txt
+40,omelet,omelet.txt
+41,ganmodoki,ganmodoki.txt
+42,jiaozi,jiaozi.txt
+43,stew,stew.txt
+44,teriyaki grilled fish,teriyaki grilled fish.txt
+45,fried fish,fried fish.txt
+46,grilled salmon,grilled salmon.txt
+47,salmon meuniere,salmon meuniere.txt
+48,sashimi,sashimi.txt
+49,grilled pacific saury,grilled pacific saury.txt
+50,sukiyaki,sukiyaki.txt
+51,sweet and sour pork,sweet and sour pork.txt
+52,lightly roasted fish,lightly roasted fish.txt
+53,steamed egg hotchpotch,steamed egg hotchpotch.txt
+54,tempura,tempura.txt
+55,fried chicken,fried chicken.txt
+56,sirloin cutlet,sirloin cutlet.txt
+57,nanbanzuke,nanbanzuke.txt
+58,boiled fish,boiled fish.txt
+59,seasoned beef with potatoes,seasoned beef with potatoes.txt
+60,hambarg steak,hambarg steak.txt
+61,steak,steak.txt
+62,dried fish,dried fish.txt
+63,ginger pork saute,ginger pork saute.txt
+64,spicy chili-flavored tofu,spicy chili-flavored tofu.txt
+65,yakitori,yakitori.txt
+66,cabbage roll,cabbage roll.txt
+67,omelet,omelet.txt
+68,egg sunny-side up,egg sunny-side up.txt
+69,natto,natto.txt
+70,cold tofu,cold tofu.txt
+71,egg roll,egg roll.txt
+72,chilled noodle,chilled noodle.txt
+73,stir-fried beef and peppers,stir-fried beef and peppers.txt
+74,simmered pork,simmered pork.txt
+75,boiled chicken and vegetables,boiled chicken and vegetables.txt
+76,sashimi bowl,sashimi bowl.txt
+77,sushi bowl,sushi bowl.txt
+78,fish-shaped pancake with bean jam,fish-shaped pancake with bean jam.txt
+79,shrimp with chill source,shrimp with chill source.txt
+80,roast chicken,roast chicken.txt
+81,steamed meat dumpling,steamed meat dumpling.txt
+82,omelet with fried rice,omelet with fried rice.txt
+83,cutlet curry,cutlet curry.txt
+84,spaghetti meat sauce,spaghetti meat sauce.txt
+85,fried shrimp,fried shrimp.txt
+86,potato salad,potato salad.txt
+87,green salad,green salad.txt
+88,macaroni salad,macaroni salad.txt
+89,Japanese tofu and vegetable chowder,Japanese tofu and vegetable chowder.txt
+90,pork miso soup,pork miso soup.txt
+91,chinese soup,chinese soup.txt
+92,beef bowl,beef bowl.txt
+93,kinpira-style sauteed burdock,kinpira-style sauteed burdock.txt
+94,rice ball,rice ball.txt
+95,pizza toast,pizza toast.txt
+96,dipping noodles,dipping noodles.txt
+97,hot dog,hot dog.txt
+98,french fries,french fries.txt
+99,mixed rice,mixed rice.txt
+100,goya chanpuru,goya chanpuru.txt
+101,green curry,green curry.txt
+102,okinawa soba,okinawa soba.txt
+103,mango pudding,mango pudding.txt
+104,almond jelly,almond jelly.txt
+105,jjigae,jjigae.txt
+106,dak galbi,dak galbi.txt
+107,dry curry,dry curry.txt
+108,kamameshi,kamameshi.txt
+109,rice vermicelli,rice vermicelli.txt
+110,paella,paella.txt
+111,tanmen,tanmen.txt
+112,kushikatu,kushikatu.txt
+113,yellow curry,yellow curry.txt
+114,pancake,pancake.txt
+115,champon,champon.txt
+116,crape,crape.txt
+117,tiramisu,tiramisu.txt
+118,waffle,waffle.txt
+119,rare cheese cake,rare cheese cake.txt
+120,shortcake,shortcake.txt
+121,chop suey,chop suey.txt
+122,twice cooked pork,twice cooked pork.txt
+123,mushroom risotto,mushroom risotto.txt
+124,samul,samul.txt
+125,zoni,zoni.txt
+126,french toast,french toast.txt
+127,fine white noodles,fine white noodles.txt
+128,minestrone,minestrone.txt
+129,pot au feu,pot au feu.txt
+130,chicken nugget,chicken nugget.txt
+131,namero,namero.txt
+132,french bread,french bread.txt
+133,rice gruel,rice gruel.txt
+134,broiled eel bowl,broiled eel bowl.txt
+135,clear soup,clear soup.txt
+136,yudofu,yudofu.txt
+137,mozuku,mozuku.txt
+138,inarizushi,inarizushi.txt
+139,pork loin cutlet,pork loin cutlet.txt
+140,pork fillet cutlet,pork fillet cutlet.txt
+141,chicken cutlet,chicken cutlet.txt
+142,ham cutlet,ham cutlet.txt
+143,minced meat cutlet,minced meat cutlet.txt
+144,thinly sliced raw horsemeat,thinly sliced raw horsemeat.txt
+145,bagel,bagel.txt
+146,scone,scone.txt
+147,tortilla,tortilla.txt
+148,tacos,tacos.txt
+149,nachos,nachos.txt
+150,meat loaf,meat loaf.txt
+151,scrambled egg,scrambled egg.txt
+152,rice gratin,rice gratin.txt
+153,lasagna,lasagna.txt
+154,Caesar salad,Caesar salad.txt
+155,oatmeal,oatmeal.txt
+156,fried pork dumplings served in soup,fried pork dumplings served in soup.txt
+157,oshiruko,oshiruko.txt
+158,muffin,muffin.txt
+159,popcorn,popcorn.txt
+160,cream puff,cream puff.txt
+161,doughnut,doughnut.txt
+162,apple pie,apple pie.txt
+163,parfait,parfait.txt
+164,fried pork in scoop,fried pork in scoop.txt
+165,lamb kebabs,lamb kebabs.txt
+166,"dish consisting of stir-fried potato, eggplant and green pepper","dish consisting of stir-fried potato, eggplant and green pepper.txt"
+167,roast duck,roast duck.txt
+168,hot pot,hot pot.txt
+169,pork belly,pork belly.txt
+170,xiao long bao,xiao long bao.txt
+171,moon cake,moon cake.txt
+172,custard tart,custard tart.txt
+173,beef noodle soup,beef noodle soup.txt
+174,pork cutlet,pork cutlet.txt
+175,minced pork rice,minced pork rice.txt
+176,fish ball soup,fish ball soup.txt
+177,oyster omelette,oyster omelette.txt
+178,glutinous oil rice,glutinous oil rice.txt
+179,trunip pudding,trunip pudding.txt
+180,stinky tofu,stinky tofu.txt
+181,lemon fig jelly,lemon fig jelly.txt
+182,khao soi,khao soi.txt
+183,Sour prawn soup,Sour prawn soup.txt
+184,Thai papaya salad,Thai papaya salad.txt
+185,"boned, sliced Hainan-style chicken with marinated rice","boned, sliced Hainan-style chicken with marinated rice.txt"
+186,"hot and sour, fish and vegetable ragout","hot and sour, fish and vegetable ragout.txt"
+187,stir-fried mixed vegetables,stir-fried mixed vegetables.txt
+188,beef in oyster sauce,beef in oyster sauce.txt
+189,pork satay,pork satay.txt
+190,spicy chicken salad,spicy chicken salad.txt
+191,noodles with fish curry,noodles with fish curry.txt
+192,Pork Sticky Noodles,Pork Sticky Noodles.txt
+193,Pork with lemon,Pork with lemon.txt
+194,stewed pork leg,stewed pork leg.txt
+195,charcoal-boiled pork neck,charcoal-boiled pork neck.txt
+196,fried mussel pancakes,fried mussel pancakes.txt
+197,Deep Fried Chicken Wing,Deep Fried Chicken Wing.txt
+198,Barbecued red pork in sauce with rice,Barbecued red pork in sauce with rice.txt
+199,Rice with roast duck,Rice with roast duck.txt
+200,Rice crispy pork,Rice crispy pork.txt
+201,Wonton soup,Wonton soup.txt
+202,Chicken Rice Curry With Coconut,Chicken Rice Curry With Coconut.txt
+203,Crispy Noodles,Crispy Noodles.txt
+204,Egg Noodle In Chicken Yellow Curry,Egg Noodle In Chicken Yellow Curry.txt
+205,coconut milk soup,coconut milk soup.txt
+206,pho,pho.txt
+207,Hue beef rice vermicelli soup,Hue beef rice vermicelli soup.txt
+208,Vermicelli noodles with snails,Vermicelli noodles with snails.txt
+209,Fried spring rolls,Fried spring rolls.txt
+210,Steamed rice roll,Steamed rice roll.txt
+211,Shrimp patties,Shrimp patties.txt
+212,ball shaped bun with pork,ball shaped bun with pork.txt
+213,Coconut milk-flavored crepes with shrimp and beef,Coconut milk-flavored crepes with shrimp and beef.txt
+214,Small steamed savory rice pancake,Small steamed savory rice pancake.txt
+215,Glutinous Rice Balls,Glutinous Rice Balls.txt
+216,loco moco,loco moco.txt
+217,haupia,haupia.txt
+218,malasada,malasada.txt
+219,laulau,laulau.txt
+220,spam musubi,spam musubi.txt
+221,oxtail soup,oxtail soup.txt
+222,adobo,adobo.txt
+223,lumpia,lumpia.txt
+224,brownie,brownie.txt
+225,churro,churro.txt
+226,jambalaya,jambalaya.txt
+227,nasi goreng,nasi goreng.txt
+228,ayam goreng,ayam goreng.txt
+229,ayam bakar,ayam bakar.txt
+230,bubur ayam,bubur ayam.txt
+231,gulai,gulai.txt
+232,laksa,laksa.txt
+233,mie ayam,mie ayam.txt
+234,mie goreng,mie goreng.txt
+235,nasi campur,nasi campur.txt
+236,nasi padang,nasi padang.txt
+237,nasi uduk,nasi uduk.txt
+238,babi guling,babi guling.txt
+239,kaya toast,kaya toast.txt
+240,bak kut teh,bak kut teh.txt
+241,curry puff,curry puff.txt
+242,chow mein,chow mein.txt
+243,zha jiang mian,zha jiang mian.txt
+244,kung pao chicken,kung pao chicken.txt
+245,crullers,crullers.txt
+246,eggplant with garlic sauce,eggplant with garlic sauce.txt
+247,three cup chicken,three cup chicken.txt
+248,bean curd family style,bean curd family style.txt
+249,salt & pepper fried shrimp with shell,salt & pepper fried shrimp with shell.txt
+250,baked salmon,baked salmon.txt
+251,braised pork meat ball with napa cabbage,braised pork meat ball with napa cabbage.txt
+252,winter melon soup,winter melon soup.txt
+253,steamed spareribs,steamed spareribs.txt
+254,chinese pumpkin pie,chinese pumpkin pie.txt
+255,eight treasure rice,eight treasure rice.txt
+256,hot & sour soup,hot & sour soup.txt
